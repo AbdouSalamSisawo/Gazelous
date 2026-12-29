@@ -1,5 +1,3 @@
-# Gazelous
-This is my first Github reporsitory
 You are a senior full-stack web developer and UI/UX engineer. I have uploaded two clean source packages:
 1. **archiva-clean.zip** — The design template (from interior.framer.photos). Use this strictly for layout architecture, visual hierarchy, color palette, typography, spacing, section rhythm, and micro-interactions.
 2. **illuminating-asia-clean.zip** — The real client content and media (from illuminatingasia.com). Use this strictly for all text, branding, project data, award credentials, navigation structure, contact details, logo (`IA-LOGO-1.png`), and real images.
